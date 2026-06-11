@@ -1,0 +1,12 @@
+1 - Ana Paula Meireles
+1 - Ticket_Manager 
+1 - apsousa3@stefanini.com
+2 - Fabiano Araújo
+2 - Coordenador_operação
+2 - faferreira@stefanini.com
+3 - Bruno Rodrigues
+3 - Gerente_Serviço
+3 - brodrigues1@stefanini.com
+4 - Renato Rigobelli
+4 - Gerente_Executivo
+4 - rrferreira1@stefanini.com
